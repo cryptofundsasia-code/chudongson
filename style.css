@@ -737,3 +737,262 @@ article hr {
     font-size: 11px;
   }
 }
+.heroLinks,
+.refs {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  font-size: 14px;
+}
+.heroLinks a {
+  padding: 7px 0;
+  font-weight: 700;
+}
+.heroLinks a:last-child {
+  color: #ffdb9f;
+}
+.intro {
+  padding: 30px 0;
+}
+.hero h1 {
+  font-size: clamp(36px, 5vw, 70px);
+}
+header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+nav {
+  gap: clamp(10px, 1.9vw, 28px);
+}
+main h2 {
+  margin: 7px 0 14px;
+}
+#catalog > .top {
+  align-items: center;
+}
+.refs {
+  gap: 10px;
+  justify-content: space-between;
+  font-size: 13px;
+}
+#pairs,
+#samples {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+#pairs h3 {
+  width: 100%;
+  margin: 0;
+}
+#pairs > div,
+#samples > div {
+  flex: 1;
+  background: #ece6d7;
+  border-radius: 12px;
+  padding: 8px 0 15px;
+  font-size: 18px;
+}
+#samples svg,
+#pairs svg {
+  max-width: 100%;
+}
+#samples > div > div,
+#pairs > div > div {
+  font:
+    14px Nunito,
+    Arial;
+}
+.packs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+.packs h3 {
+  margin: 12px 0;
+}
+#modernGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+#modernGrid > div {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 10px 14px;
+  gap: 6px;
+  font-size: 14px;
+}
+#modernGrid button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+}
+#modernGrid .modern {
+  grid-row: span 2;
+  color: #854a22;
+  font-size: 54px;
+}
+#modernGrid b {
+  font-size: 21px;
+}
+#modernGrid code {
+  font-size: 12px;
+}
+.find {
+  margin: 16px 0;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  max-width: 600px;
+}
+.find input {
+  flex: 1;
+  min-width: 0;
+}
+#matches {
+  font-size: 14px;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #ba793d;
+  outline-offset: 3px;
+}
+#nguon article {
+  max-width: 910px;
+  margin: 18px auto;
+  line-height: 1.75;
+}
+#nguon article p {
+  font-size: 16px;
+}
+#nguon small {
+  display: block;
+  margin-top: 28px;
+}
+#nguon small:first-child {
+  margin-top: 0;
+}
+#song {
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+#song .top {
+  align-items: center;
+}
+#check {
+  overflow-wrap: anywhere;
+}
+#grid .tile {
+  min-width: 0;
+}
+@media (max-width: 1060px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 2px;
+    padding-top: 10px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .intro {
+    max-width: 64%;
+  }
+  #drum {
+    opacity: 0.35;
+    right: -24%;
+  }
+}
+@media (max-width: 800px) {
+  nav {
+    font-size: 14px;
+    gap: 6px;
+  }
+  #catalog .top,
+  #song .top {
+    align-items: start;
+    gap: 4px;
+  }
+  .intro {
+    max-width: 100%;
+    padding: 22px 0;
+  }
+  #drum {
+    opacity: 0.16;
+    right: -320px;
+  }
+  .heroLinks {
+    margin-top: 9px;
+    font-size: 13px;
+    gap: 2px 16px;
+  }
+  .heroLinks a {
+    padding: 4px 0;
+  }
+  .packs {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 8vw, 47px);
+  }
+  main.wrap {
+    padding-top: 22px;
+  }
+  #modernGrid {
+    grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+    gap: 8px;
+  }
+  #modernGrid > div {
+    padding: 8px;
+  }
+  #pairs,
+  #samples {
+    gap: 6px;
+  }
+  #pairs > div,
+  #samples > div {
+    min-width: 80px;
+  }
+  #pairs > div > div,
+  #samples > div > div {
+    font-size: 12px;
+  }
+}
+@media (max-width: 495px) {
+  nav {
+    font-size: clamp(11px, 3.18vw, 14px);
+    gap: 3px;
+  }
+  .brand {
+    gap: 5px;
+    font-size: 20px;
+  }
+  #mark {
+    width: 32px;
+  }
+  .bar .btn {
+    font-size: 13px;
+    padding: 9px;
+  }
+}

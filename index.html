@@ -2,24 +2,26 @@
 <html lang="vi">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Việt Cổ – Đông Sơn Script</title>
+<meta name="description" content="Tra cứu 27 mục ký hiệu Đông Sơn theo giả thuyết của Lê Trọng Khánh và thử viết Quốc ngữ bằng 178 mã hiện đại.">
+<title>Chữ Việt cổ · Ký hiệu Đông Sơn</title>
 <link rel="stylesheet" href="style.css">
-<header><div class="wrap bar"><a class="brand" href="#bang"><svg viewBox="-50 -50 100 100" id="mark" aria-hidden="true"></svg>Việt Cổ</a>
-<nav><a href="#song">Viết 1:1</a><a href="#bang">Bảng chữ</a><a href="#doi">Đối chiếu</a><a href="#viet">Soạn chữ</a><a href="#nguon">Tư liệu</a></nav>
+<header><div class="wrap bar"><a class="brand" href="#bang"><svg viewBox="-50 -50 100 100" id="mark" aria-hidden="true"></svg>Chữ Việt cổ</a>
+<nav aria-label="Chuyên mục"><a href="#bang">Bảng ký hiệu</a><a href="#doi">Đối chiếu</a><a href="#viet">Ghép dấu</a><a href="#song">Viết 1:1</a><a href="#nguon">Tư liệu</a></nav>
 <a class="btn" href="#tai">↓ &nbsp; Tải bộ chữ</a></div></header>
 <section class="hero"><div class="wrap"><svg id="drum" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
-<div class="intro"><small>◆ &nbsp; THƯ VIỆN CHỮ VIỆT CỔ</small><h1>Đông Sơn <i>Script</i></h1>
-<p>Bản vẽ lại theo giả thuyết của Lê Trọng Khánh (1986).<br> Cách đọc các ký hiệu vẫn còn được tranh luận.</p>
-<div class="stats">18 phụ âm &nbsp; · &nbsp; 9 nguyên âm &nbsp; · &nbsp; 31 dạng chữ</div></div></div></section>
+<div class="intro"><small>◆ &nbsp; THƯ VIỆN CHỮ VIỆT CỔ</small><h1>Ký hiệu <i>Đông Sơn</i></h1>
+<p>Bản vẽ lại theo công trình của Lê Trọng Khánh (1986).<br>Cách đọc và chức năng ghi âm vẫn là giả thuyết.</p>
+<div class="stats">18 phụ âm &nbsp; · &nbsp; 9 nguyên âm &nbsp; · &nbsp; 31 dạng ký hiệu</div><div class="heroLinks"><a href="#nguon">Xem căn cứ nghiên cứu</a><a href="#song">Thử viết “Tôi yêu tiếng Việt” →</a></div></div></div></section>
 <main class="wrap">
-<section id="song">
-<div class="top"><h2>Viết song song</h2><span class="badge">Bản mở rộng hiện đại · 1:1</span></div>
-<div class="duo">
+<noscript>Hãy bật JavaScript để tra cứu và soạn chữ. Bạn vẫn có thể tải <a href="DongSon.csv">bảng 27 mục</a> và <a href="Viet178.csv">bảng mở rộng</a>.</noscript>
+<section id="song" hidden><small>QUY ƯỚC HIỆN ĐẠI · DONG SON VIET</small>
+<div class="top"><h2>Viết Quốc ngữ 1:1</h2><span class="badge">178 mã riêng</span></div>
+<p>Mỗi chữ Quốc ngữ có một mã riêng, kể cả chữ hoa và chữ mang dấu thanh. Câu dưới đây minh họa cách viết hiện đại do dự án thiết kế. <a href="#ma">Tra 178 mã →</a></p><div class="duo">
 <div><label for="plain">QUỐC NGỮ</label><textarea id="plain" rows="2" spellcheck="false">Tôi yêu tiếng Việt</textarea></div>
-<div><label for="encoded">ĐÔNG SƠN · QUY ƯỚC SỐ</label><textarea id="encoded" rows="2" spellcheck="false" aria-describedby="check"></textarea></div>
+<div><label for="encoded">BỘ CHỮ MỞ RỘNG</label><textarea id="encoded" rows="2" spellcheck="false" aria-describedby="check"></textarea></div>
 </div>
 <div class="row"><span id="check" role="status"></span><button id="resetDemo">Câu mẫu</button><button id="copyDemo" class="btn">Chép ký hiệu</button><button id="exportDemo">Tải SVG ↓</button></div>
-<p class="tip">Gõ bên Quốc ngữ hoặc dán mã Đông Sơn Việt vào ô ký hiệu để đọc ngược. Chọn một tiếng bên dưới để xem từng nét và mã chữ.</p>
+<p class="tip">Gõ bên Quốc ngữ hoặc dán mã của bộ mở rộng vào ô ký hiệu để đọc ngược. Chọn một tiếng để xem từng chữ. Mã P và N dẫn đến hình tham khảo, không xác nhận cách đọc cổ.</p>
 <div id="words"></div><div id="parts"></div>
 <details id="guide"><summary>Ghép câu và đối chiếu CVNSS4.0</summary>
 <p>Trong câu mẫu, <b>tôi</b> chỉ người nói, <b>yêu</b> biểu đạt tình cảm, <b>tiếng Việt</b> là đối tượng của tình cảm đó. Hai tiếng cuối tạo thành một cụm danh từ. Chương trình giữ thứ tự câu và khoảng trắng, không tự suy ra ranh giới từ.</p>
@@ -27,17 +29,22 @@
 <p>Chạy tệp CVNSS4.0 bản 5.0.0-audit-safe với câu mẫu cho kết quả <b>Toiy iwy tizb Vidf</b>. Đây là ví dụ cố định. Công cụ đó lưu nhiều cách đọc cho một mã, chẳng hạn <code>ed</code> có thể trả về “ề” hoặc “oet”. Bộ chữ trên dành mã riêng cho từng chữ Quốc ngữ để đọc ngược mà không cần đoán.</p>
 <a href="#nguon">Xem phương pháp và cơ sở toán học →</a> · <a download href="Viet178.csv">Tải bảng 178 mã</a>
 </details></section>
-<section id="catalog">
-<div class="top"><h2 id="title">Bảng chữ cái</h2>
+<section id="ma" hidden><small>QUY ƯỚC HIỆN ĐẠI · DONG SON VIET</small>
+<h2>Tra 178 mã mở rộng</h2><p>Chọn chữ để chèn vào ô Quốc ngữ. Liên kết P hoặc N mở hình tham khảo từ bảng nghiên cứu. Chữ i và y được vẽ mới.</p>
+<div class="row"><a href="#song">← Viết Quốc ngữ 1:1</a><a download href="Viet178.csv">Tải bảng mã CSV ↓</a></div>
+<div class="row find"><input id="findCode" type="search" placeholder="Nhập chữ, U+E100, P08 hoặc tên thanh…" aria-label="Tra mã mở rộng"><span id="matches" role="status"></span></div>
+<div id="modernGrid"></div></section>
+<section id="catalog"><small>BẢNG NGHIÊN CỨU · DONG SON STUDY</small>
+<div class="top"><h2 id="title">Bảng ký hiệu</h2>
 <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" placeholder="Tìm âm, IPA, mã chữ…" aria-label="Tìm âm, IPA, mã chữ"></label></div>
-<div class="filters"><button data-group="">Tất cả</button><button data-group="P">Phụ âm</button><button data-group="N">Nguyên âm</button><span id="count"></span></div>
-<div id="layout"><div id="grid"></div><aside id="detail"></aside></div>
-<div id="compare" hidden><p>IPA tham khảo theo giọng Hà Nội, bỏ thanh điệu. Đọc các giá trị theo thứ tự cột Quốc ngữ. Dấu ′ chỉ thuộc nhãn bản in.</p>
-<div class="scroll"><table><thead><tr><th>Mã</th><th>Glyph</th><th>Nhãn gốc</th><th>Quốc ngữ</th><th>IPA hiện đại</th><th>Ví dụ</th><th>Mã riêng</th></tr></thead><tbody></tbody></table></div>
+<div class="filters"><button data-group="">Tất cả</button><button data-group="P">Phụ âm</button><button data-group="N">Nguyên âm</button><span id="count" role="status"></span></div>
+<div class="notice" hidden id="empty">Không tìm thấy ký hiệu. <button id="resetSearch">Xóa bộ lọc</button></div><div id="layout"><div id="grid"></div><aside id="detail"></aside></div>
+<div id="compare" hidden><p>IPA chỉ cách đọc Quốc ngữ hiện đại theo giọng Hà Nội, bỏ thanh điệu. Đọc các giá trị theo thứ tự cột Quốc ngữ. Dấu ′ chỉ thuộc nhãn bản in.</p>
+<div class="scroll"><table><thead><tr><th>Mã</th><th>Ký hiệu</th><th>Nhãn bản in</th><th>Quốc ngữ</th><th>IPA hiện đại</th><th>Ví dụ hiện đại</th><th>Mã riêng</th></tr></thead><tbody></tbody></table></div>
 <h3>29 chữ cái Quốc ngữ</h3><p>Chọn một chữ để xem mọi nhãn có chứa chữ đó. Dấu gạch ngang cho biết không có nhãn tương ứng.</p><div id="az"></div></div>
 </section>
-<section id="viet" hidden><h2>Soạn theo bảng 27 mục</h2><a href="#song">Mở bộ gõ giữ đủ dấu và chữ hoa →</a><p>Gõ Quốc ngữ để thay từng cụm chữ hoặc chọn trực tiếp trên bàn phím. Các ký hiệu xếp ngang để thử phông. Công cụ không dịch nghĩa hay phục nguyên tiếng Việt cổ.</p>
-<div class="paper"><label for="input">Văn bản đầu vào</label><textarea id="input" rows="3" spellcheck="false">thư pha mao</textarea>
+<section id="viet" hidden><small>BẢNG NGHIÊN CỨU · DONG SON STUDY</small><h2>Ghép dấu theo bảng 27 mục</h2><a href="#song">Mở bộ gõ giữ đủ dấu và chữ hoa →</a><p>Chế độ này bỏ dấu thanh và không phân biệt hoa thường khi tìm ký hiệu. Nhập cụm chữ hoặc chọn từng dạng trên bàn phím. Các ký hiệu xếp ngang để thử phông. Công cụ không dịch nghĩa hay phục nguyên tiếng Việt cổ.</p>
+<div id="pairs"></div><div class="paper"><label for="input">Văn bản đầu vào</label><textarea id="input" rows="3" spellcheck="false">thư vư pha</textarea>
 <div class="row"><button id="convert" class="btn">Chuyển ký hiệu</button><button id="clear">Xóa hết</button></div>
 <h3>Kết quả</h3><div id="output" aria-live="polite"></div><p id="status"></p>
 <div class="row"><button id="copy">Sao chép mã riêng</button><button id="save">Tải bản SVG ↓</button></div>
@@ -63,14 +70,17 @@
 <p>Bảng 18 phụ âm và 9 nguyên âm do Lê Trọng Khánh đề xuất dựa trên cách ông diễn giải dấu trên hiện vật. Bản số hóa này vẽ tay lại đường nét từ hình 10, có điều chỉnh độ dày và tỷ lệ. Mã P, N và các điểm mã riêng do dự án đặt.</p>
 <a href="https://luocsutocviet.com/wp-content/uploads/2020/08/10-1.png?w=656">Xem bảng quét gốc ↗</a> · <a href="https://luocsutocviet.com/2020/08/06/501-su-hinh-thanh-va-phat-trien-chu-viet-co/">Đọc công trình năm 1986 ↗</a>
 <h3>Ví dụ ghép dấu theo giả thuyết</h3><div id="samples"></div>
-<p>Tác giả đặt ư trên th hoặc v, đặt a sau ph. Ô N05 thiếu nhãn âm, N07 có dấu hỏi. P08 được chép t từ nét in gần giống dấu cộng. Các dạng này cần đối chiếu thêm.</p>
+<p>Tác giả đặt ư trên th hoặc v, đặt a sau ph. Mục N05 thiếu nhãn âm, N07 có dấu hỏi. P08 được chép là t, đối chiếu hàng phụ âm trên rìu Bắc Ninh ở trang in 32. Các dạng này cần đối chiếu thêm.</p>
 <h3>Giới hạn của cách đọc</h3>
 <p>Chưa đủ chứng cứ xác lập đây là một hệ thống ghi âm Đông Sơn. IPA trong bảng dùng để so sánh cách đọc chữ Quốc ngữ ngày nay, có thể khác giữa vùng miền và vị trí trong tiếng. Ví dụ ở bảng là từ hiện đại.</p>
 <a href="https://www.ngonnguvadoisong.vn/index.php/nnds/article/view/2749">Nghiên cứu phản biện, Ngôn ngữ và Đời sống (2022) ↗</a><br>
 <a href="https://thinkingasart.philograph.com/wp-content/uploads/2015/09/kirby2011vietnamese.pdf">James Kirby, Vietnamese (Hanoi Vietnamese), 2011 ↗</a></article></section>
-<section id="tai" hidden><h2>Tải bộ chữ</h2><p>Dong Son Study · Bảng nghiên cứu và bản mở rộng 1:1</p><div class="paper" id="downloads"></div>
-<h3>Cách sử dụng</h3><p>Với mục Viết song song, cài DongSonViet.ttf và chọn Dong Son Viet. Với bảng 27 mục, cài DongSon.ttf, mở mục Soạn chữ rồi sao chép kết quả sang trình soạn thảo và chọn phông Dong Son Study. Mã U+E000–E01A và U+E020–E023 thuộc vùng dùng riêng Unicode. Khi chia sẻ cho người chưa cài phông, hãy xuất SVG để giữ đúng hình.</p></section>
+<section id="tai" hidden><h2>Tải bộ chữ</h2><p>Chọn đúng phông cho từng bộ mã. Để chia sẻ hình mà không cần cài phông, hãy xuất SVG từ bộ gõ.</p>
+<div class="packs"><article class="paper"><small>BẢNG NGHIÊN CỨU</small><h3>Dong Son Study</h3><p>27 mục · 31 dạng ký hiệu<br>U+E000–E01A và U+E020–E023</p><a href="#viet">Ghép dấu →</a><div id="studyFiles"></div></article>
+<article class="paper"><small>QUY ƯỚC HIỆN ĐẠI</small><h3>Dong Son Viet</h3><p>178 mã · 29 chữ cái Quốc ngữ<br>U+E100–E1B1</p><a href="#song">Viết Quốc ngữ 1:1 →</a><div id="modernFiles"></div></article></div>
+<a id="offline" href="DongSon.html" download>Tải ứng dụng ngoại tuyến (HTML) ↓</a>
+<h3>Cách sử dụng</h3><p>Cài tệp TTF, sao chép ký hiệu từ bộ gõ tương ứng và chọn tên phông trong trình soạn thảo. Tệp WOFF2 dành cho website. Hai bộ dùng vùng mã riêng Unicode nên có thể hiện sai hình nếu chọn nhầm phông.</p></section>
 </main>
-<footer class="wrap">Việt Cổ &nbsp; / &nbsp; Đông Sơn Script <a href="https://github.com/cryptofundsasia-code/chudongson">Mã nguồn GitHub ↗</a></footer>
-<script src="data.js"></script><script src="app.js"></script><script src="viet-map.js"></script><script src="parallel.js"></script>
+<footer class="wrap">Chữ Việt cổ &nbsp; / &nbsp; Ký hiệu Đông Sơn <a href="https://github.com/cryptofundsasia-code/chudongson">Mã nguồn GitHub ↗</a></footer>
+<script src="data.js"></script><script src="viet-map.js"></script><script src="app.js"></script><script src="parallel.js"></script>
 </html>

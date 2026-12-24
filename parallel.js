@@ -53,6 +53,13 @@ function showWord(token) {
           : "Giữ nguyên",
       ),
     );
+    if (row?.[1]) {
+      const origin = tile.lastChild;
+      origin.replaceChildren(
+        reference(row[1]),
+        row[4] === "—" ? "" : " · " + row[4],
+      );
+    }
     box.append(tile);
   }
   if ([...token].length > 64) box.append(part("p", "Hiển thị 64 ký tự đầu."));
@@ -62,12 +69,17 @@ function refresh(reverse = false) {
     if (reverse) plain.value = decodeViet(encoded.value);
     else encoded.value = encodeViet(plain.value);
   } catch (e) {
+    plain.value = "";
+    $("#parts").replaceChildren();
+    $("#words").replaceChildren();
+    $("#copyDemo").disabled = $("#exportDemo").disabled = true;
     check.textContent = e.message;
     return;
   }
   const src = plain.value.normalize("NFC");
   const ok =
     encodeViet(src) === encoded.value && decodeViet(encoded.value) === src;
+  $("#copyDemo").disabled = $("#exportDemo").disabled = !ok || !src;
   let n = 0;
   for (const c of src) if (byLetter.has(c)) n++;
   check.textContent = ok
@@ -148,3 +160,59 @@ for (const tuple of [
   $("#exampleRows").append(tr);
 }
 refresh();
+
+function reference(ref) {
+  const a = part("a", ref);
+  a.href = "#bang/" + ref + "/1";
+  a.title = "Hình tham khảo " + ref + " trong bảng nghiên cứu";
+  return a;
+}
+function renderCodes() {
+  const q = $("#findCode").value.normalize("NFC").trim().toLowerCase();
+  const box = $("#modernGrid");
+  box.replaceChildren();
+  for (const [letter, ref, , , tone] of vietMap) {
+    const sym = byLetter.get(letter);
+    const hex = code(sym.codePointAt(0));
+    if (
+      q &&
+      !(q.length === 1
+        ? letter.toLowerCase() === q
+        : [hex, ref, tone].some((t) => t.toLowerCase().includes(q)))
+    )
+      continue;
+    const card = part("div", "");
+    const insert = part("button", "");
+    insert.append(
+      part("span", sym, "modern"),
+      part("b", letter),
+      part("code", hex),
+    );
+    insert.setAttribute("aria-label", "Chèn chữ " + letter + " " + hex);
+    insert.onclick = () => {
+      plain.setRangeText(
+        letter,
+        plain.selectionStart,
+        plain.selectionEnd,
+        "end",
+      );
+      refresh();
+      location.hash = "song";
+      requestAnimationFrame(() => plain.focus());
+    };
+    card.append(
+      insert,
+      ref ? reference(ref) : part("span", "Vẽ mới"),
+      part("span", tone === "—" ? "Phụ âm" : tone),
+    );
+    box.append(card);
+  }
+  $("#matches").textContent = box.childElementCount + " / " + vietMap.length;
+  if (!box.childElementCount) box.append(part("p", "Không tìm thấy mã."));
+}
+if (location.hash.startsWith("#ma/")) {
+  const ref = location.hash.split("/")[1];
+  if (letters.some((l) => l.id === ref)) $("#findCode").value = ref;
+}
+$("#findCode").oninput = renderCodes;
+renderCodes();

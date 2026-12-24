@@ -12,7 +12,8 @@ css=read('style.css')
 for name in [p.name for p in Path('.').glob('*.woff2')]+['DongSon.ttf']:
     css=css.replace(name,url(name))
 html=read('index.html').replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
-for file in ['data.js','app.js','viet-map.js','parallel.js']:
+html=html.replace('<a id="offline" href="DongSon.html" download>Tải ứng dụng ngoại tuyến (HTML) ↓</a>','<p>Bạn đang dùng bản ngoại tuyến.</p>')
+for file in ['data.js' ,'app.js','viet-map.js','parallel.js']:
     html=html.replace('<script src="'+file+'"></script>','<script>'+read(file)+'</script>')
 files=['DongSonViet.ttf','DongSonViet.woff2','Viet178.csv','DongSon.ttf','DongSon.woff2','DongSon-SVG.zip','DongSon.csv','glyphs.txt']
 links=''.join('document.querySelectorAll(\'a[download][href="'+f+'"]\').forEach(a=>a.setAttribute("download","'+f+'"));' for f in files)

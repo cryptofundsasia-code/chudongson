@@ -131,8 +131,9 @@ function detail(l, j = 0) {
     "Nhãn bản in": l.label,
     "Quốc ngữ": l.latin.join(", ") || "Chưa rõ",
     "IPA hiện đại": l.ipa ? "/" + l.ipa + "/" : "—",
-    "Ví dụ": l.example || "—",
+    "Ví dụ hiện đại": l.example || "—",
     "Mã riêng": code(c),
+    Dạng: j + 1 + " / " + l.codes.length,
   };
   $("#detail").innerHTML =
     "<small>" +
@@ -164,10 +165,25 @@ function detail(l, j = 0) {
       .join("") +
     "</dl><p>" +
     l.note +
-    '</p><div class="row"><button class="btn" id="one">Chép glyph</button><button id="vector">Tải SVG ↓</button></div>';
+    '</p><div class="row"><button class="btn" id="one">Chép ký hiệu</button><button id="vector">Tải SVG ↓</button></div><div class="refs"><a id="perma" href="#bang/' +
+    l.id +
+    "/" +
+    (j + 1) +
+    '">Liên kết ' +
+    l.id +
+    " · dạng " +
+    (j + 1) +
+    '</a><a href="#nguon">Tư liệu ↗</a></div>';
   all("[data-form]").forEach(
     (b) => (b.onclick = () => detail(l, +b.dataset.form)),
   );
+  const refs = vietMap.filter(([, ref]) => ref === l.id);
+  if (refs.length && j === 0) {
+    const link = document.createElement("a");
+    link.href = "#ma/" + l.id;
+    link.textContent = "Xem " + refs.length + " mã hiện đại dùng hình này →";
+    $("#detail .refs").append(link);
+  }
   $("#one").onclick = (e) => copy(char(c), e.currentTarget);
   $("#vector").onclick = () =>
     download(l.id + "-" + (j + 1) + ".svg", svg(pathTag(l.paths[j])));
@@ -176,7 +192,7 @@ function detail(l, j = 0) {
     b.setAttribute("aria-pressed", b.dataset.id === l.id);
   });
 }
-const search = $("input");
+const search = $(".search input");
 let initial = "";
 function render() {
   const q = search.value.trim().normalize("NFC").toLowerCase();
@@ -197,7 +213,10 @@ function render() {
   all("[data-group]").forEach((b) =>
     b.classList.toggle("active", group === b.dataset.group),
   );
-  $("#count").textContent = list.length + " / 27";
+  $("#count").textContent = list.length + " / " + letters.length;
+  $("#empty").hidden = !!list.length;
+  for (const b of all("[data-group]"))
+    b.setAttribute("aria-pressed", String(group === b.dataset.group));
   $("#grid").innerHTML =
     list
       .map(
@@ -211,7 +230,7 @@ function render() {
           (l.label === "—" ? "Chưa rõ" : l.label) +
           "</button>",
       )
-      .join("") || "Không có kết quả.";
+      .join("") || "";
   all(".tile").forEach(
     (b, i) =>
       (b.onclick = () => {
@@ -221,14 +240,23 @@ function render() {
       }),
   );
   $("#detail").hidden = !list.length;
-  if (list.length) detail(list.includes(selected) ? selected : list[0]);
+  if (list.length) {
+    const item = list.includes(selected) ? selected : list[0];
+    detail(
+      item,
+      Math.max(
+        0,
+        item.codes.findIndex((c) => code(c).toLowerCase() === q),
+      ),
+    );
+  }
   $("#compare tbody").innerHTML =
     list
       .map(
         (l) =>
           "<tr>" +
           [
-            l.id,
+            '<a href="#bang/' + l.id + '/1">' + l.id + "</a>",
             l.codes.map(glyph).join(""),
             l.label,
             l.latin.join(", ") || "—",
@@ -273,24 +301,51 @@ for (const a of "aăâbcdđeêghiklmnoôơpqrstuưvxy") {
   };
   $("#az").append(b);
 }
+function clearFilters() {
+  group = initial = search.value = "";
+  render();
+}
+$("#resetSearch").onclick = () => {
+  clearFilters();
+  search.focus();
+};
+const pageNames = {
+  bang: "Bảng ký hiệu",
+  doi: "Đối chiếu Quốc ngữ và IPA",
+  viet: "Ghép dấu",
+  song: "Viết Quốc ngữ 1:1",
+  ma: "Tra 178 mã mở rộng",
+  nguon: "Tư liệu và phương pháp",
+  tai: "Tải bộ chữ",
+};
 function route() {
-  page = location.hash.slice(1);
-  if (!["doi", "viet", "nguon", "tai", "song"].includes(page)) page = "bang";
-  all("main>section").forEach(
-    (s) =>
-      (s.hidden =
-        s.id !== (page === "bang" || page === "doi" ? "catalog" : page)),
-  );
+  const [name, id, form] = location.hash.slice(1).split("/");
+  page = Object.hasOwn(pageNames, name) ? name : "bang";
+  document.title = pageNames[page] + " · Chữ Việt cổ";
+  const section = ["bang", "doi"].includes(page) ? "catalog" : page;
+  for (const s of all("main>section")) s.hidden = s.id !== section;
+  $(".hero").hidden = page !== "bang" || !!id;
   $("#layout").hidden = page !== "bang";
   $("#compare").hidden = page !== "doi";
-  $("#title").textContent =
-    page === "doi" ? "Đối chiếu Latinh & IPA" : "Bảng chữ cái";
-  all("nav a").forEach((a) =>
-    a.classList.toggle("active", a.hash === "#" + page),
-  );
-  if (!location.hash) $("#song").hidden = false;
-  if (page === "song") $("#song").scrollIntoView();
-  else window.scrollTo(0, 0);
+  $("#title").textContent = pageNames[page];
+  for (const a of all("header a:not(.brand)")) {
+    const current = a.hash === "#" + (page === "ma" ? "song" : page);
+    a.classList.toggle("active", current);
+    if (current) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+  if (page === "ma") {
+    $("#findCode").value = letters.some((l) => l.id === id) ? id : "";
+    $("#findCode").dispatchEvent(new Event("input"));
+  }
+  if (page === "bang") {
+    const item = letters.find((l) => l.id === id);
+    if (item) {
+      clearFilters();
+      detail(item, item.codes[Number(form) - 1] ? Number(form) - 1 : 0);
+    } else if (initial) clearFilters();
+  }
+  window.scrollTo(0, 0);
 }
 window.onhashchange = route;
 render();
@@ -380,7 +435,12 @@ $("#save").onclick = () => {
 for (const { c, l, j } of variants) {
   const b = document.createElement("button");
   b.innerHTML =
-    glyph(c) + l.id + (j ? "b" : "") + "<small>" + l.label + "</small>";
+    glyph(c) +
+    l.id +
+    (l.codes.length > 1 ? " · " + (j + 1) : "") +
+    "<small>" +
+    l.label +
+    "</small>";
   b.onclick = () => {
     input.setRangeText(
       char(c),
@@ -414,6 +474,22 @@ for (const [id, s] of [
       "</div>",
   );
 }
+$("#pairs").innerHTML =
+  "<h3>Vị trí dấu theo giả thuyết</h3>" + $("#samples").innerHTML;
+for (const box of [$("#pairs"), $("#samples")]) {
+  const ids = [
+    ["P04", "N03"],
+    ["P17", "N03"],
+    ["P11", "N02"],
+  ];
+  [...box.querySelectorAll("div")].forEach((el, i) => {
+    const line = document.createElement("div");
+    line.innerHTML = ids[i]
+      .map((id) => '<a href="#bang/' + id + '/1">' + id + "</a>")
+      .join(" + ");
+    el.append(line);
+  });
+}
 for (const [file, title] of Object.entries({
   "DongSonViet.ttf": "Phông 1:1 cho máy tính",
   "DongSonViet.woff2": "Phông 1:1 cho web",
@@ -424,7 +500,7 @@ for (const [file, title] of Object.entries({
   "DongSon.csv": "Bảng đối chiếu",
   "glyphs.txt": "Nét vẽ và dữ liệu gốc",
 })) {
-  $("#downloads").insertAdjacentHTML(
+  $(file.includes("Viet") ? "#modernFiles" : "#studyFiles").insertAdjacentHTML(
     "beforeend",
     '<div class="download">' +
       title +
