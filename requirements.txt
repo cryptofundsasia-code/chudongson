@@ -1,0 +1,3 @@
+fonttools[woff]>=4.55
+shapely>=2.1
+svgpathtools>=1.6

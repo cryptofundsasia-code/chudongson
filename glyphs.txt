@@ -1,0 +1,28 @@
+# Nhãn bản in | Quốc ngữ | IPA tham khảo | Ví dụ hiện đại | Dáng nét | Đường SVG, dấu ; tách dạng khác
+s, x|s x|s|sen, xe|Hai cung mở ra hai phía, chạm lưng ở giữa.|M19 29 C63 18 62 82 19 71 M81 29 C37 18 38 82 81 71
+s′, x′|s x|s|sen, xe|Hai cung đối nhau theo chiều dọc. Dấu phẩy trên thuộc nhãn gốc, chưa rõ giá trị âm.|M20 24 C27 58 73 58 80 24 M20 76 C27 42 73 42 80 76
+đ|đ|ɗ|đá|Vòm lớn với hai đầu cuộn vào trong.|M31 59 C27 80 10 66 17 48 C29 17 77 20 83 52 Q86 79 68 64
+th|th|tʰ|thư|Nét gập cong hoặc dạng giống số hai.|M55 16 Q54 32 38 44 C76 24 75 57 32 82;M25 28 C54 0 83 31 32 75 Q53 84 75 71
+r, g|r g|z · ɣ|rổ, gà|Nét ngắn đi xuống và nét dài đi lên.|M23 40 L34 77 Q60 49 76 18
+h|h|h|hoa|Hai móc cong nối nhau theo chiều ngang.|M36 31 C-3 33 17 94 48 52 S96 65 68 65
+ng|ng|ŋ|ngà|Nét xoắn cuộn vào trong.|M62 16 C18 46 26 86 55 81 C86 75 62 30 47 55 Q43 65 55 65
+t|t|t|ta|Vòm có chấm ở giữa. Nhãn t trông gần giống dấu cộng trong bản quét.|M22 70 C-1 28 87 8 81 69 M48 49 l1 0
+c, k|c k|k|cá, kê|Nét xiên lên, sổ xuống và móc chân.|M23 77 L19 64 L71 19 L70 73 L59 74
+m|m|m|mây|Chuỗi nét uốn có vòng nhỏ ở đầu phải.|M10 36 C13 24 32 17 25 53 S33 84 43 47 S54 28 53 67 Q61 32 73 28 C88 18 63 80 82 77 C98 75 85 56 62 62
+ph|ph|f|pha|Hai nét cong liên tiếp mở lên trên.|M16 31 C43 6 14 107 44 64 L53 25 Q54 94 74 64 Q85 50 74 25
+ph′|ph|f|phà|Vòng ở giữa với nét ngang vươn sang phải. Chưa rõ ý nghĩa của dấu phẩy trên.|M15 44 Q34 18 34 55 C34 97 77 62 68 32 C62 12 28 48 87 39
+ch|ch|tɕ|chim|Nét gấp ở đỉnh và móc chân về bên phải.|M26 76 Q47 52 45 20 L63 33 Q48 70 75 75
+kh|kh|x|khế|Móc trái mềm nối với nét đứng và vòng chân.|M19 39 Q49 13 38 47 T59 64 L64 17 Q56 93 75 76 Q87 65 65 64
+n|n|n|nón|Hai nét đứng nối thấp, chân phải có vòng.|M32 24 L34 68 L60 56 L62 17 Q55 94 70 76 Q80 67 61 62
+l|l|l|lá|Nét uốn xuống rồi bật lên, kết bằng nét sổ.|M20 29 Q38 8 31 50 T56 49 Q81 6 69 81
+v, b|v b|v · ɓ|voi, bè|Nét cong mở lên, cuộn ở đầu trái.|M39 40 C40 16 8 36 23 56 C40 81 81 70 76 19
+p|p|p|pin|Góc nhọn hẹp với nhánh phải cao.|M27 36 L38 78 L71 17
+o|o|ɔ|ong|Vòng có gạch chéo hoặc có cuống.|M27 28 C-4 57 66 98 76 62 C85 23 40 12 27 28 L70 69;M51 29 L49 12 M50 29 C7 28 12 80 51 78 C94 77 89 28 50 29
+a|a|aː|an|Móc dài, đỉnh có nút. Theo tác giả, a đứng sau phụ âm.|M44 32 Q34 12 56 23 Q78 33 39 80
+ư|ư|ɯ|thư|Nét chếch cong. Theo tác giả, ư có thể đặt trên th hoặc v.|M24 75 Q66 60 73 23
+ay, ai|ay ai|aj · aːj|tay, tai|Hai vòng cong xếp dọc.|M62 19 C30 5 14 70 59 47 C80 35 30 43 35 72 Q44 90 58 74
+—||| |Hai nét tạo góc. Bản quét không ghi âm đọc ở ô này.|M20 74 L47 23 L75 73;M26 24 L74 54 L22 77
+e|e|ɛ|em|Cặp nét song song nghiêng trái hoặc phải.|M15 25 L49 77 M48 25 L82 77;M16 76 L50 24 M49 76 L83 24
+uaoo (?)||||Nét cuộn ở đỉnh. Cách chép nhãn còn nghi vấn, không tự động chuyển.|M48 80 Q17 23 49 23 C78 20 79 56 54 44
+u|u|u|thu|Móc cong quay về trái ở chân.|M31 43 C22 17 75 8 68 42 Q64 55 33 81
+ia, iê|ia iê|iə|bia, biên|Vòm thấp nối nét ngang bên phải.|M14 64 C17 27 56 28 51 64 L86 63

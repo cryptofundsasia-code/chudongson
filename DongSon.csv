@@ -1,0 +1,28 @@
+﻿Mã,Nhãn,Latinh,IPA hiện đại,Ví dụ,Mô tả,Mã riêng
+P01,"s, x",s x,s,"sen, xe","Hai cung mở ra hai phía, chạm lưng ở giữa.",U+E000
+P02,"s′, x′",s x,s,"sen, xe","Hai cung đối nhau theo chiều dọc. Dấu phẩy trên thuộc nhãn gốc, chưa rõ giá trị âm.",U+E001
+P03,đ,đ,ɗ,đá,Vòm lớn với hai đầu cuộn vào trong.,U+E002
+P04,th,th,tʰ,thư,Nét gập cong hoặc dạng giống số hai.,U+E003 U+E020
+P05,"r, g",r g,z · ɣ,"rổ, gà",Nét ngắn đi xuống và nét dài đi lên.,U+E004
+P06,h,h,h,hoa,Hai móc cong nối nhau theo chiều ngang.,U+E005
+P07,ng,ng,ŋ,ngà,Nét xoắn cuộn vào trong.,U+E006
+P08,t,t,t,ta,Vòm có chấm ở giữa. Nhãn t trông gần giống dấu cộng trong bản quét.,U+E007
+P09,"c, k",c k,k,"cá, kê","Nét xiên lên, sổ xuống và móc chân.",U+E008
+P10,m,m,m,mây,Chuỗi nét uốn có vòng nhỏ ở đầu phải.,U+E009
+P11,ph,ph,f,pha,Hai nét cong liên tiếp mở lên trên.,U+E00A
+P12,ph′,ph,f,phà,Vòng ở giữa với nét ngang vươn sang phải. Chưa rõ ý nghĩa của dấu phẩy trên.,U+E00B
+P13,ch,ch,tɕ,chim,Nét gấp ở đỉnh và móc chân về bên phải.,U+E00C
+P14,kh,kh,x,khế,Móc trái mềm nối với nét đứng và vòng chân.,U+E00D
+P15,n,n,n,nón,"Hai nét đứng nối thấp, chân phải có vòng.",U+E00E
+P16,l,l,l,lá,"Nét uốn xuống rồi bật lên, kết bằng nét sổ.",U+E00F
+P17,"v, b",v b,v · ɓ,"voi, bè","Nét cong mở lên, cuộn ở đầu trái.",U+E010
+P18,p,p,p,pin,Góc nhọn hẹp với nhánh phải cao.,U+E011
+N01,o,o,ɔ,ong,Vòng có gạch chéo hoặc có cuống.,U+E012 U+E021
+N02,a,a,aː,an,"Móc dài, đỉnh có nút. Theo tác giả, a đứng sau phụ âm.",U+E013
+N03,ư,ư,ɯ,thư,"Nét chếch cong. Theo tác giả, ư có thể đặt trên th hoặc v.",U+E014
+N04,"ay, ai",ay ai,aj · aːj,"tay, tai",Hai vòng cong xếp dọc.,U+E015
+N05,—,,, ,Hai nét tạo góc. Bản quét không ghi âm đọc ở ô này.,U+E016 U+E022
+N06,e,e,ɛ,em,Cặp nét song song nghiêng trái hoặc phải.,U+E017 U+E023
+N07,uaoo (?),,,,"Nét cuộn ở đỉnh. Cách chép nhãn còn nghi vấn, không tự động chuyển.",U+E018
+N08,u,u,u,thu,Móc cong quay về trái ở chân.,U+E019
+N09,"ia, iê",ia iê,iə,"bia, biên",Vòm thấp nối nét ngang bên phải.,U+E01A

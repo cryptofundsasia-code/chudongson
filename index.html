@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Việt Cổ – Đông Sơn Script</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar"><a class="brand" href="#bang"><svg viewBox="-50 -50 100 100" id="mark" aria-hidden="true"></svg>Việt Cổ</a>
+<nav><a href="#bang">Bảng chữ</a><a href="#doi">Đối chiếu</a><a href="#viet">Soạn chữ</a><a href="#nguon">Tư liệu</a></nav>
+<a class="btn" href="#tai">↓ &nbsp; Tải bộ chữ</a></div></header>
+<section class="hero"><div class="wrap"><svg id="drum" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
+<div class="intro"><small>◆ &nbsp; THƯ VIỆN CHỮ VIỆT CỔ</small><h1>Đông Sơn <i>Script</i></h1>
+<p>Bản vẽ lại theo giả thuyết của Lê Trọng Khánh (1986).<br> Cách đọc các ký hiệu vẫn còn được tranh luận.</p>
+<div class="stats">18 phụ âm &nbsp; · &nbsp; 9 nguyên âm &nbsp; · &nbsp; 31 dạng chữ</div></div></div></section>
+<main class="wrap">
+<section id="catalog">
+<div class="top"><h2 id="title">Bảng chữ cái</h2>
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" placeholder="Tìm âm, IPA, mã chữ…" aria-label="Tìm âm, IPA, mã chữ"></label></div>
+<div class="filters"><button data-group="">Tất cả</button><button data-group="P">Phụ âm</button><button data-group="N">Nguyên âm</button><span id="count"></span></div>
+<div id="layout"><div id="grid"></div><aside id="detail"></aside></div>
+<div id="compare" hidden><p>IPA tham khảo theo giọng Hà Nội, bỏ thanh điệu. Đọc các giá trị theo thứ tự cột Quốc ngữ. Dấu ′ chỉ thuộc nhãn bản in.</p>
+<div class="scroll"><table><thead><tr><th>Mã</th><th>Glyph</th><th>Nhãn gốc</th><th>Quốc ngữ</th><th>IPA hiện đại</th><th>Ví dụ</th><th>Mã riêng</th></tr></thead><tbody></tbody></table></div>
+<h3>29 chữ cái Quốc ngữ</h3><p>Chọn một chữ để xem mọi nhãn có chứa chữ đó. Dấu gạch ngang cho biết không có nhãn tương ứng.</p><div id="az"></div></div>
+</section>
+<section id="viet" hidden><h2>Soạn chữ</h2><p>Gõ Quốc ngữ để thay từng cụm chữ hoặc chọn trực tiếp trên bàn phím. Các ký hiệu xếp ngang để thử phông. Công cụ không dịch nghĩa hay phục nguyên tiếng Việt cổ.</p>
+<div class="paper"><label for="input">Văn bản đầu vào</label><textarea id="input" rows="3" spellcheck="false">thư pha mao</textarea>
+<div class="row"><button id="convert" class="btn">Chuyển ký hiệu</button><button id="clear">Xóa hết</button></div>
+<h3>Kết quả</h3><div id="output" aria-live="polite"></div><p id="status"></p>
+<div class="row"><button id="copy">Sao chép mã riêng</button><button id="save">Tải bản SVG ↓</button></div>
+<h3>Bàn phím ký hiệu</h3><p>Chèn vào vị trí con trỏ trong ô đầu vào. Mỗi dạng có mã riêng.</p><div id="keys"></div></div></section>
+<section id="nguon" hidden><h2>Tư liệu và phương pháp</h2>
+<article class="paper"><h3>Đâu là dữ liệu của tác giả?</h3>
+<p>Bảng 18 phụ âm và 9 nguyên âm do Lê Trọng Khánh đề xuất dựa trên cách ông diễn giải dấu trên hiện vật. Bản số hóa này vẽ tay lại đường nét từ hình 10, có điều chỉnh độ dày và tỷ lệ. Mã P, N và các điểm mã riêng do dự án đặt.</p>
+<a href="https://luocsutocviet.com/wp-content/uploads/2020/08/10-1.png?w=656">Xem bảng quét gốc ↗</a> · <a href="https://luocsutocviet.com/2020/08/06/501-su-hinh-thanh-va-phat-trien-chu-viet-co/">Đọc công trình năm 1986 ↗</a>
+<h3>Ví dụ ghép dấu theo giả thuyết</h3><div id="samples"></div>
+<p>Tác giả đặt ư trên th hoặc v, đặt a sau ph. Ô N05 thiếu nhãn âm, N07 có dấu hỏi. P08 được chép t từ nét in gần giống dấu cộng. Các dạng này cần đối chiếu thêm.</p>
+<h3>Giới hạn của cách đọc</h3>
+<p>Chưa đủ chứng cứ xác lập đây là một hệ thống ghi âm Đông Sơn. IPA trong bảng dùng để so sánh cách đọc chữ Quốc ngữ ngày nay, có thể khác giữa vùng miền và vị trí trong tiếng. Ví dụ ở bảng là từ hiện đại.</p>
+<a href="https://www.ngonnguvadoisong.vn/index.php/nnds/article/view/2749">Nghiên cứu phản biện, Ngôn ngữ và Đời sống (2022) ↗</a><br>
+<a href="https://thinkingasart.philograph.com/wp-content/uploads/2015/09/kirby2011vietnamese.pdf">James Kirby, Vietnamese (Hanoi Vietnamese), 2011 ↗</a></article></section>
+<section id="tai" hidden><h2>Tải bộ chữ</h2><p>Dong Son Study · Phiên bản 1.0</p><div class="paper" id="downloads"></div>
+<h3>Cách sử dụng</h3><p>Cài tệp TTF, mở mục Soạn chữ rồi sao chép kết quả sang trình soạn thảo và chọn phông Dong Son Study. Mã U+E000–E01A và U+E020–E023 thuộc vùng dùng riêng Unicode. Khi chia sẻ cho người chưa cài phông, hãy xuất SVG để giữ đúng hình.</p></section>
+</main>
+<footer class="wrap">Việt Cổ &nbsp; / &nbsp; Đông Sơn Script <a href="https://github.com/cryptofundsasia-code/chudongson">Mã nguồn GitHub ↗</a></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</html>
