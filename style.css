@@ -1,4 +1,36 @@
 @font-face {
+  font-family: Nunito;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(nunito-sans-latin-wght-normal.woff2);
+}
+@font-face {
+  font-family: Nunito;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(nunito-sans-vietnamese-wght-normal.woff2);
+  unicode-range:
+    U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329,
+    U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: Lora;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(lora-latin-wght-normal.woff2);
+}
+@font-face {
+  font-family: Lora;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(lora-vietnamese-wght-normal.woff2);
+  unicode-range:
+    U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329,
+    U+1EA0-1EF9, U+20AB;
+}
+@font-face {
   font-family: DS;
   src:
     url(DongSon.woff2) format("woff2"),
@@ -18,7 +50,8 @@ body {
   background: #f7f5ed;
   color: var(--ink);
   font:
-    16px/1.55 Arial,
+    16px/1.55 Nunito,
+    Arial,
     sans-serif;
 }
 .wrap {
@@ -56,7 +89,9 @@ footer,
   text-decoration: none;
 }
 .brand {
-  font: bold 28px Georgia;
+  font:
+    bold 28px Lora,
+    Georgia;
   gap: 9px;
 }
 #mark {
@@ -79,7 +114,9 @@ nav a:hover {
 }
 button,
 .btn {
-  font: 600 14px Arial;
+  font:
+    600 14px Nunito,
+    Arial;
   cursor: pointer;
   background: var(--paper);
   color: inherit;
@@ -120,7 +157,9 @@ button:hover,
   padding: 39px 0;
 }
 small {
-  font: bold 12px Arial;
+  font:
+    bold 12px Nunito,
+    Arial;
   letter-spacing: 2px;
   color: var(--gold);
 }
@@ -132,7 +171,8 @@ h1,
 h2,
 h3 {
   font:
-    normal 38px/1.17 Georgia,
+    normal 38px/1.17 Lora,
+    Georgia,
     serif;
   margin: 0;
   letter-spacing: -1px;
@@ -212,7 +252,9 @@ input:focus {
   flex-direction: column;
   align-items: center;
   gap: 3px;
-  font: bold 19px Georgia;
+  font:
+    bold 19px Lora,
+    Georgia;
 }
 .tile em,
 .code {
@@ -343,6 +385,7 @@ textarea,
   margin: 10px 0;
   font:
     23px/1.45 DS,
+    Nunito,
     Arial;
 }
 #output {
@@ -461,5 +504,236 @@ footer {
   }
   .brand {
     font-size: 23px;
+  }
+}
+@font-face {
+  font-family: DSV;
+  src: url(DongSonViet.woff2);
+}
+#song {
+  padding: 12px 0 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 18px;
+}
+.badge {
+  color: #83441b;
+  background: #f4e7d0;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 20px 0 14px;
+}
+.duo > div {
+  min-width: 0;
+  padding: 15px 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.duo > div:last-child {
+  background: #113d36;
+  color: #ffdfa4;
+}
+.duo label {
+  font-size: 12px;
+  letter-spacing: 1.6px;
+  font-weight: bold;
+}
+.duo textarea {
+  min-height: 88px;
+  height: 112px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 10px 0;
+  background: none;
+  font:
+    clamp(24px, 2.6vw, 36px)/1.35 Lora,
+    serif;
+}
+.modern,
+#encoded {
+  font-family: DSV, Nunito, sans-serif;
+  font-weight: 400;
+}
+#encoded {
+  font-size: clamp(22px, 2.6vw, 36px);
+  line-height: 1.42;
+}
+#check {
+  margin-right: auto;
+  font-size: 15px;
+  font-weight: 700;
+}
+.tip {
+  font-size: 15px;
+}
+#words,
+#parts {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+#words button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  flex: 1 1 145px;
+  padding: 8px;
+}
+#words button[aria-pressed="true"] {
+  background: #fff1d9;
+  border-color: var(--gold);
+}
+#words .modern,
+td.modern {
+  font-size: 28px;
+  color: #80471b;
+}
+#parts > div {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 10px;
+  background: #eeeadd;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+#parts .modern {
+  grid-row: span 3;
+  align-self: center;
+  font-size: 45px;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 0;
+}
+article li {
+  margin: 12px 0;
+}
+article ul {
+  padding-left: 20px;
+}
+article hr {
+  margin: 27px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 980px) {
+  nav {
+    gap: 14px;
+  }
+  .duo {
+    grid-template-columns: 1fr;
+  }
+  .duo textarea {
+    height: 85px;
+    min-height: 60px;
+  }
+  .intro {
+    max-width: 56%;
+  }
+}
+@media (max-width: 800px) {
+  .intro {
+    max-width: 100%;
+  }
+  nav {
+    gap: 4px;
+    font-size: 13px;
+  }
+  .bar {
+    gap: 1px;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .duo {
+    gap: 8px;
+    margin: 10px 0;
+  }
+  .duo > div {
+    padding: 10px 14px;
+  }
+  .duo textarea,
+  #encoded {
+    font-size: clamp(17px, 5vw, 26px);
+    height: 68px;
+    padding: 5px 0;
+  }
+  #check {
+    width: 100%;
+  }
+  #song .row button {
+    padding: 11px 9px;
+    font-size: 13px;
+  }
+  #parts > div {
+    padding: 8px;
+  }
+  #song .top {
+    gap: 6px;
+  }
+  #words button {
+    flex-basis: 128px;
+  }
+  .download {
+    flex-wrap: wrap;
+  }
+  #song {
+    padding: 0 0 14px;
+  }
+  #drum {
+    opacity: 0.14;
+  }
+  #parts .modern {
+    font-size: 32px;
+  }
+  .filters {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 390px) {
+  nav {
+    font-size: 11.5px;
+  }
+  .brand {
+    font-size: 19px;
+  }
+  .bar .btn {
+    padding: 10px;
+  }
+  h1 {
+    font-size: 39px;
+  }
+  #words .modern {
+    font-size: 22px;
+  }
+  footer {
+    flex-wrap: wrap;
+  }
+  #grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tile {
+    min-width: 0;
+    font-size: 14px;
+  }
+  .stats {
+    font-size: 11px;
   }
 }

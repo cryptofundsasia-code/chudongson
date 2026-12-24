@@ -1,0 +1,179 @@
+﻿Quốc ngữ,Mã riêng,Chữ nền,Thanh,Tham khảo hình,Dạng chữ
+a,U+E100,a,ngang,N02,thường
+A,U+E101,a,ngang,N02,hoa
+à,U+E102,a,huyền,N02,thường
+À,U+E103,a,huyền,N02,hoa
+á,U+E104,a,sắc,N02,thường
+Á,U+E105,a,sắc,N02,hoa
+ả,U+E106,a,hỏi,N02,thường
+Ả,U+E107,a,hỏi,N02,hoa
+ã,U+E108,a,ngã,N02,thường
+Ã,U+E109,a,ngã,N02,hoa
+ạ,U+E10A,a,nặng,N02,thường
+Ạ,U+E10B,a,nặng,N02,hoa
+ă,U+E10C,ă,ngang,N02,thường
+Ă,U+E10D,ă,ngang,N02,hoa
+ằ,U+E10E,ă,huyền,N02,thường
+Ằ,U+E10F,ă,huyền,N02,hoa
+ắ,U+E110,ă,sắc,N02,thường
+Ắ,U+E111,ă,sắc,N02,hoa
+ẳ,U+E112,ă,hỏi,N02,thường
+Ẳ,U+E113,ă,hỏi,N02,hoa
+ẵ,U+E114,ă,ngã,N02,thường
+Ẵ,U+E115,ă,ngã,N02,hoa
+ặ,U+E116,ă,nặng,N02,thường
+Ặ,U+E117,ă,nặng,N02,hoa
+â,U+E118,â,ngang,N02,thường
+Â,U+E119,â,ngang,N02,hoa
+ầ,U+E11A,â,huyền,N02,thường
+Ầ,U+E11B,â,huyền,N02,hoa
+ấ,U+E11C,â,sắc,N02,thường
+Ấ,U+E11D,â,sắc,N02,hoa
+ẩ,U+E11E,â,hỏi,N02,thường
+Ẩ,U+E11F,â,hỏi,N02,hoa
+ẫ,U+E120,â,ngã,N02,thường
+Ẫ,U+E121,â,ngã,N02,hoa
+ậ,U+E122,â,nặng,N02,thường
+Ậ,U+E123,â,nặng,N02,hoa
+b,U+E124,b,—,P17,thường
+B,U+E125,b,—,P17,hoa
+c,U+E126,c,—,P09,thường
+C,U+E127,c,—,P09,hoa
+d,U+E128,d,—,P03,thường
+D,U+E129,d,—,P03,hoa
+đ,U+E12A,đ,—,P03,thường
+Đ,U+E12B,đ,—,P03,hoa
+e,U+E12C,e,ngang,N06,thường
+E,U+E12D,e,ngang,N06,hoa
+è,U+E12E,e,huyền,N06,thường
+È,U+E12F,e,huyền,N06,hoa
+é,U+E130,e,sắc,N06,thường
+É,U+E131,e,sắc,N06,hoa
+ẻ,U+E132,e,hỏi,N06,thường
+Ẻ,U+E133,e,hỏi,N06,hoa
+ẽ,U+E134,e,ngã,N06,thường
+Ẽ,U+E135,e,ngã,N06,hoa
+ẹ,U+E136,e,nặng,N06,thường
+Ẹ,U+E137,e,nặng,N06,hoa
+ê,U+E138,ê,ngang,N06,thường
+Ê,U+E139,ê,ngang,N06,hoa
+ề,U+E13A,ê,huyền,N06,thường
+Ề,U+E13B,ê,huyền,N06,hoa
+ế,U+E13C,ê,sắc,N06,thường
+Ế,U+E13D,ê,sắc,N06,hoa
+ể,U+E13E,ê,hỏi,N06,thường
+Ể,U+E13F,ê,hỏi,N06,hoa
+ễ,U+E140,ê,ngã,N06,thường
+Ễ,U+E141,ê,ngã,N06,hoa
+ệ,U+E142,ê,nặng,N06,thường
+Ệ,U+E143,ê,nặng,N06,hoa
+g,U+E144,g,—,P05,thường
+G,U+E145,g,—,P05,hoa
+h,U+E146,h,—,P06,thường
+H,U+E147,h,—,P06,hoa
+i,U+E148,i,ngang,Sáng tạo,thường
+I,U+E149,i,ngang,Sáng tạo,hoa
+ì,U+E14A,i,huyền,Sáng tạo,thường
+Ì,U+E14B,i,huyền,Sáng tạo,hoa
+í,U+E14C,i,sắc,Sáng tạo,thường
+Í,U+E14D,i,sắc,Sáng tạo,hoa
+ỉ,U+E14E,i,hỏi,Sáng tạo,thường
+Ỉ,U+E14F,i,hỏi,Sáng tạo,hoa
+ĩ,U+E150,i,ngã,Sáng tạo,thường
+Ĩ,U+E151,i,ngã,Sáng tạo,hoa
+ị,U+E152,i,nặng,Sáng tạo,thường
+Ị,U+E153,i,nặng,Sáng tạo,hoa
+k,U+E154,k,—,P09,thường
+K,U+E155,k,—,P09,hoa
+l,U+E156,l,—,P16,thường
+L,U+E157,l,—,P16,hoa
+m,U+E158,m,—,P10,thường
+M,U+E159,m,—,P10,hoa
+n,U+E15A,n,—,P15,thường
+N,U+E15B,n,—,P15,hoa
+o,U+E15C,o,ngang,N01,thường
+O,U+E15D,o,ngang,N01,hoa
+ò,U+E15E,o,huyền,N01,thường
+Ò,U+E15F,o,huyền,N01,hoa
+ó,U+E160,o,sắc,N01,thường
+Ó,U+E161,o,sắc,N01,hoa
+ỏ,U+E162,o,hỏi,N01,thường
+Ỏ,U+E163,o,hỏi,N01,hoa
+õ,U+E164,o,ngã,N01,thường
+Õ,U+E165,o,ngã,N01,hoa
+ọ,U+E166,o,nặng,N01,thường
+Ọ,U+E167,o,nặng,N01,hoa
+ô,U+E168,ô,ngang,N01,thường
+Ô,U+E169,ô,ngang,N01,hoa
+ồ,U+E16A,ô,huyền,N01,thường
+Ồ,U+E16B,ô,huyền,N01,hoa
+ố,U+E16C,ô,sắc,N01,thường
+Ố,U+E16D,ô,sắc,N01,hoa
+ổ,U+E16E,ô,hỏi,N01,thường
+Ổ,U+E16F,ô,hỏi,N01,hoa
+ỗ,U+E170,ô,ngã,N01,thường
+Ỗ,U+E171,ô,ngã,N01,hoa
+ộ,U+E172,ô,nặng,N01,thường
+Ộ,U+E173,ô,nặng,N01,hoa
+ơ,U+E174,ơ,ngang,N01,thường
+Ơ,U+E175,ơ,ngang,N01,hoa
+ờ,U+E176,ơ,huyền,N01,thường
+Ờ,U+E177,ơ,huyền,N01,hoa
+ớ,U+E178,ơ,sắc,N01,thường
+Ớ,U+E179,ơ,sắc,N01,hoa
+ở,U+E17A,ơ,hỏi,N01,thường
+Ở,U+E17B,ơ,hỏi,N01,hoa
+ỡ,U+E17C,ơ,ngã,N01,thường
+Ỡ,U+E17D,ơ,ngã,N01,hoa
+ợ,U+E17E,ơ,nặng,N01,thường
+Ợ,U+E17F,ơ,nặng,N01,hoa
+p,U+E180,p,—,P18,thường
+P,U+E181,p,—,P18,hoa
+q,U+E182,q,—,P09,thường
+Q,U+E183,q,—,P09,hoa
+r,U+E184,r,—,P05,thường
+R,U+E185,r,—,P05,hoa
+s,U+E186,s,—,P01,thường
+S,U+E187,s,—,P01,hoa
+t,U+E188,t,—,P08,thường
+T,U+E189,t,—,P08,hoa
+u,U+E18A,u,ngang,N08,thường
+U,U+E18B,u,ngang,N08,hoa
+ù,U+E18C,u,huyền,N08,thường
+Ù,U+E18D,u,huyền,N08,hoa
+ú,U+E18E,u,sắc,N08,thường
+Ú,U+E18F,u,sắc,N08,hoa
+ủ,U+E190,u,hỏi,N08,thường
+Ủ,U+E191,u,hỏi,N08,hoa
+ũ,U+E192,u,ngã,N08,thường
+Ũ,U+E193,u,ngã,N08,hoa
+ụ,U+E194,u,nặng,N08,thường
+Ụ,U+E195,u,nặng,N08,hoa
+ư,U+E196,ư,ngang,N03,thường
+Ư,U+E197,ư,ngang,N03,hoa
+ừ,U+E198,ư,huyền,N03,thường
+Ừ,U+E199,ư,huyền,N03,hoa
+ứ,U+E19A,ư,sắc,N03,thường
+Ứ,U+E19B,ư,sắc,N03,hoa
+ử,U+E19C,ư,hỏi,N03,thường
+Ử,U+E19D,ư,hỏi,N03,hoa
+ữ,U+E19E,ư,ngã,N03,thường
+Ữ,U+E19F,ư,ngã,N03,hoa
+ự,U+E1A0,ư,nặng,N03,thường
+Ự,U+E1A1,ư,nặng,N03,hoa
+v,U+E1A2,v,—,P17,thường
+V,U+E1A3,v,—,P17,hoa
+x,U+E1A4,x,—,P02,thường
+X,U+E1A5,x,—,P02,hoa
+y,U+E1A6,y,ngang,Sáng tạo,thường
+Y,U+E1A7,y,ngang,Sáng tạo,hoa
+ỳ,U+E1A8,y,huyền,Sáng tạo,thường
+Ỳ,U+E1A9,y,huyền,Sáng tạo,hoa
+ý,U+E1AA,y,sắc,Sáng tạo,thường
+Ý,U+E1AB,y,sắc,Sáng tạo,hoa
+ỷ,U+E1AC,y,hỏi,Sáng tạo,thường
+Ỷ,U+E1AD,y,hỏi,Sáng tạo,hoa
+ỹ,U+E1AE,y,ngã,Sáng tạo,thường
+Ỹ,U+E1AF,y,ngã,Sáng tạo,hoa
+ỵ,U+E1B0,y,nặng,Sáng tạo,thường
+Ỵ,U+E1B1,y,nặng,Sáng tạo,hoa

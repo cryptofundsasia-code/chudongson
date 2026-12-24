@@ -7,14 +7,21 @@ from svgpathtools import parse_path
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
-def outline(path):
+def outline(path,modern=False,signs=""):
     pen = TTGlyphPen(None)
     if path:
         shape = None
-        for sub in parse_path(path).continuous_subpaths():
+        strokes = [(sub,modern) for sub in parse_path(path).continuous_subpaths()]
+        if signs:
+            strokes.extend((sub,False) for sub in parse_path(signs).continuous_subpaths())
+        for sub,scale in strokes:
             points = [s.point(i/32) for s in sub for i in range(33)]
+            if scale:
+                points = [p*0.68+16+29j for p in points]
+            if modern:
+                points = [p-8 for p in points]
             line = LineString([(10*p.real, 850-10*p.imag) for p in points])
-            stroke = line.buffer(42, quad_segs=10)
+            stroke = line.buffer(29 if modern else 42, quad_segs=10)
             shape = stroke if shape is None else shape.union(stroke)
         shape = orient_polygons(shape.simplify(1.4), exterior_cw=True)
         for poly in getattr(shape, 'geoms', [shape]):

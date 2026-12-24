@@ -5,13 +5,28 @@
 <title>Việt Cổ – Đông Sơn Script</title>
 <link rel="stylesheet" href="style.css">
 <header><div class="wrap bar"><a class="brand" href="#bang"><svg viewBox="-50 -50 100 100" id="mark" aria-hidden="true"></svg>Việt Cổ</a>
-<nav><a href="#bang">Bảng chữ</a><a href="#doi">Đối chiếu</a><a href="#viet">Soạn chữ</a><a href="#nguon">Tư liệu</a></nav>
+<nav><a href="#song">Viết 1:1</a><a href="#bang">Bảng chữ</a><a href="#doi">Đối chiếu</a><a href="#viet">Soạn chữ</a><a href="#nguon">Tư liệu</a></nav>
 <a class="btn" href="#tai">↓ &nbsp; Tải bộ chữ</a></div></header>
 <section class="hero"><div class="wrap"><svg id="drum" viewBox="-300 -300 600 600" aria-hidden="true"></svg>
 <div class="intro"><small>◆ &nbsp; THƯ VIỆN CHỮ VIỆT CỔ</small><h1>Đông Sơn <i>Script</i></h1>
 <p>Bản vẽ lại theo giả thuyết của Lê Trọng Khánh (1986).<br> Cách đọc các ký hiệu vẫn còn được tranh luận.</p>
 <div class="stats">18 phụ âm &nbsp; · &nbsp; 9 nguyên âm &nbsp; · &nbsp; 31 dạng chữ</div></div></div></section>
 <main class="wrap">
+<section id="song">
+<div class="top"><h2>Viết song song</h2><span class="badge">Bản mở rộng hiện đại · 1:1</span></div>
+<div class="duo">
+<div><label for="plain">QUỐC NGỮ</label><textarea id="plain" rows="2" spellcheck="false">Tôi yêu tiếng Việt</textarea></div>
+<div><label for="encoded">ĐÔNG SƠN · QUY ƯỚC SỐ</label><textarea id="encoded" rows="2" spellcheck="false" aria-describedby="check"></textarea></div>
+</div>
+<div class="row"><span id="check" role="status"></span><button id="resetDemo">Câu mẫu</button><button id="copyDemo" class="btn">Chép ký hiệu</button><button id="exportDemo">Tải SVG ↓</button></div>
+<p class="tip">Gõ bên Quốc ngữ hoặc dán mã Đông Sơn Việt vào ô ký hiệu để đọc ngược. Chọn một tiếng bên dưới để xem từng nét và mã chữ.</p>
+<div id="words"></div><div id="parts"></div>
+<details id="guide"><summary>Ghép câu và đối chiếu CVNSS4.0</summary>
+<p>Trong câu mẫu, <b>tôi</b> chỉ người nói, <b>yêu</b> biểu đạt tình cảm, <b>tiếng Việt</b> là đối tượng của tình cảm đó. Hai tiếng cuối tạo thành một cụm danh từ. Chương trình giữ thứ tự câu và khoảng trắng, không tự suy ra ranh giới từ.</p>
+<div class="scroll"><table><thead><tr><th>Tiếng</th><th>Âm đầu</th><th>Vần</th><th>Thanh</th><th>CVNSS4.0</th><th>Mã dự án</th></tr></thead><tbody id="exampleRows"></tbody></table></div>
+<p>Chạy tệp CVNSS4.0 bản 5.0.0-audit-safe với câu mẫu cho kết quả <b>Toiy iwy tizb Vidf</b>. Đây là ví dụ cố định. Công cụ đó lưu nhiều cách đọc cho một mã, chẳng hạn <code>ed</code> có thể trả về “ề” hoặc “oet”. Bộ chữ trên dành mã riêng cho từng chữ Quốc ngữ để đọc ngược mà không cần đoán.</p>
+<a href="#nguon">Xem phương pháp và cơ sở toán học →</a> · <a download href="Viet178.csv">Tải bảng 178 mã</a>
+</details></section>
 <section id="catalog">
 <div class="top"><h2 id="title">Bảng chữ cái</h2>
 <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" placeholder="Tìm âm, IPA, mã chữ…" aria-label="Tìm âm, IPA, mã chữ"></label></div>
@@ -21,14 +36,30 @@
 <div class="scroll"><table><thead><tr><th>Mã</th><th>Glyph</th><th>Nhãn gốc</th><th>Quốc ngữ</th><th>IPA hiện đại</th><th>Ví dụ</th><th>Mã riêng</th></tr></thead><tbody></tbody></table></div>
 <h3>29 chữ cái Quốc ngữ</h3><p>Chọn một chữ để xem mọi nhãn có chứa chữ đó. Dấu gạch ngang cho biết không có nhãn tương ứng.</p><div id="az"></div></div>
 </section>
-<section id="viet" hidden><h2>Soạn chữ</h2><p>Gõ Quốc ngữ để thay từng cụm chữ hoặc chọn trực tiếp trên bàn phím. Các ký hiệu xếp ngang để thử phông. Công cụ không dịch nghĩa hay phục nguyên tiếng Việt cổ.</p>
+<section id="viet" hidden><h2>Soạn theo bảng 27 mục</h2><a href="#song">Mở bộ gõ giữ đủ dấu và chữ hoa →</a><p>Gõ Quốc ngữ để thay từng cụm chữ hoặc chọn trực tiếp trên bàn phím. Các ký hiệu xếp ngang để thử phông. Công cụ không dịch nghĩa hay phục nguyên tiếng Việt cổ.</p>
 <div class="paper"><label for="input">Văn bản đầu vào</label><textarea id="input" rows="3" spellcheck="false">thư pha mao</textarea>
 <div class="row"><button id="convert" class="btn">Chuyển ký hiệu</button><button id="clear">Xóa hết</button></div>
 <h3>Kết quả</h3><div id="output" aria-live="polite"></div><p id="status"></p>
 <div class="row"><button id="copy">Sao chép mã riêng</button><button id="save">Tải bản SVG ↓</button></div>
 <h3>Bàn phím ký hiệu</h3><p>Chèn vào vị trí con trỏ trong ô đầu vào. Mỗi dạng có mã riêng.</p><div id="keys"></div></div></section>
 <section id="nguon" hidden><h2>Tư liệu và phương pháp</h2>
-<article class="paper"><h3>Đâu là dữ liệu của tác giả?</h3>
+<article class="paper">
+<small>01 &nbsp; ĐỌC BẢN QUÉT</small><h3>Từ dấu trên hiện vật đến giả thuyết chữ viết</h3>
+<p>Trong <i>Sự hình thành và phát triển chữ Việt cổ</i> (1986), Lê Trọng Khánh đặt các cách lưu tin bằng dây thắt nút, hình khắc và dấu trên đồ đồng vào một quá trình phát triển chữ viết. Mối liên hệ giữa các nhóm dấu là giả thuyết của tác giả. Sự giống nhau về hình dáng chưa đủ chứng minh cùng một cách đọc hay cùng nguồn gốc.</p>
+<ul><li><b>Trang in 31, trang PDF 32.</b> Trên lưỡi cày, tác giả thử đọc tổ hợp dấu là “xó”, liên hệ với “chó”. Ông cũng lưu ý một dấu riêng lẻ chưa cho biết nghĩa của cả văn bản. Trên rìu cân xòe, ông ghép ư trên th thành “thư”, liên hệ với hành động mang, đeo.</li>
+<li><b>Trang in 32, trang PDF 33.</b> Với rìu Bắc Ninh, một hàng thiếu dấu được cho là nguyên âm nên không đọc trọn. Với trống Lũng Cú, tác giả đề xuất ư trên v thành “vư”. Không tự điền phần khuyết là nguyên tắc khi đối chiếu.</li>
+<li><b>Trang in 33, trang PDF 34.</b> Tác giả nêu 18 phụ âm, 9 nguyên âm và nhận xét về vị trí dấu, phụ âm cao và thấp. Bản PDF kết thúc tại đây. Bảng hình dùng để vẽ lại lấy từ bản số hóa liên kết bên dưới.</li></ul>
+<small>02 &nbsp; PHƯƠNG PHÁP PHỤC DỰNG</small>
+<h3>Phân biệt hình khắc, âm đọc và quy ước mới</h3>
+<p>Trước tiên, đối chiếu từng hình với bảng quét và giữ riêng bốn biến thể. Sau đó vẽ đường tâm trong ô 100 × 100, làm tròn đầu nét, ghép vùng nét thành đường bao để tạo phông. Việc chuẩn hóa này làm mất một phần độ lệch và chất liệu bề mặt. Mỗi hình có mã ổn định để người đọc so sánh lại với nguồn.</p>
+<p>Trong bảng nghiên cứu, “th” có thể ứng với một hình P04. Trong bộ 1:1, “th” luôn là hai mã t và h. Hình nền của ô mượn N01 và thêm mũ, i và y được vẽ mới. Góc nhỏ phía trên trái chỉ chữ hoa. Dấu thanh đặt trên thân, riêng nặng là chấm dưới. Các lựa chọn này phục vụ việc viết tiếng Việt ngày nay.</p>
+<small>03 &nbsp; TOÁN HỌC VÀ MÁY TÍNH</small>
+<h3>Vì sao có 178 mã?</h3>
+<p>29 chữ gồm 17 phụ âm và 12 nguyên âm, kể cả y. Mỗi nguyên âm có sáu thanh. Tính cả chữ thường và hoa, số dạng là <b>2 × (17 + 12 × 6) = 178</b>. Ví dụ “V” và “v” khác mã, “ê”, “ế” và “ệ” cũng khác mã.</p>
+<p>Sau khi chuẩn hóa Unicode NFC, xếp các chữ theo thứ tự bảng Quốc ngữ. Với nguyên âm, lần lượt dùng ngang, huyền, sắc, hỏi, ngã, nặng. Mỗi cặp đặt chữ thường trước chữ hoa. Chữ thứ i (đếm từ 0) nhận mã U+E100 + i. Đọc ngược bằng cách trừ U+E100 rồi tra đúng hàng. Vì hai chỉ số khác nhau cho hai mã khác nhau, <b>D(E(s)) = NFC(s)</b> với văn bản nhập thông thường.</p>
+<p>Dấu câu, số, khoảng trắng và ký tự ngoài bảng được giữ nguyên. Nếu đầu vào vốn chứa mã U+E100–E1B1 hoặc dấu thoát U+E1FF, hệ thống thêm U+E1FF trước ký tự đó. Ngoại lệ này dùng hai mã. NFC giữ nội dung chữ nhưng có thể thay đổi cách lưu dấu tổ hợp. Phông Đông Sơn Việt là quy ước riêng của dự án.</p>
+<p><b>Ý nghĩa.</b> Có thể luyện nhận dạng nét, so sánh hai cách ghép và trao đổi nội dung hiện đại. Việc đọc ngược đúng xác nhận tính nhất quán của bảng mã, không xác nhận tiếng nói hay câu văn lịch sử.</p>
+<a href="#song">Thử “Tôi yêu tiếng Việt” →</a><hr><h3>Đâu là dữ liệu của tác giả?</h3>
 <p>Bảng 18 phụ âm và 9 nguyên âm do Lê Trọng Khánh đề xuất dựa trên cách ông diễn giải dấu trên hiện vật. Bản số hóa này vẽ tay lại đường nét từ hình 10, có điều chỉnh độ dày và tỷ lệ. Mã P, N và các điểm mã riêng do dự án đặt.</p>
 <a href="https://luocsutocviet.com/wp-content/uploads/2020/08/10-1.png?w=656">Xem bảng quét gốc ↗</a> · <a href="https://luocsutocviet.com/2020/08/06/501-su-hinh-thanh-va-phat-trien-chu-viet-co/">Đọc công trình năm 1986 ↗</a>
 <h3>Ví dụ ghép dấu theo giả thuyết</h3><div id="samples"></div>
@@ -37,9 +68,9 @@
 <p>Chưa đủ chứng cứ xác lập đây là một hệ thống ghi âm Đông Sơn. IPA trong bảng dùng để so sánh cách đọc chữ Quốc ngữ ngày nay, có thể khác giữa vùng miền và vị trí trong tiếng. Ví dụ ở bảng là từ hiện đại.</p>
 <a href="https://www.ngonnguvadoisong.vn/index.php/nnds/article/view/2749">Nghiên cứu phản biện, Ngôn ngữ và Đời sống (2022) ↗</a><br>
 <a href="https://thinkingasart.philograph.com/wp-content/uploads/2015/09/kirby2011vietnamese.pdf">James Kirby, Vietnamese (Hanoi Vietnamese), 2011 ↗</a></article></section>
-<section id="tai" hidden><h2>Tải bộ chữ</h2><p>Dong Son Study · Phiên bản 1.0</p><div class="paper" id="downloads"></div>
-<h3>Cách sử dụng</h3><p>Cài tệp TTF, mở mục Soạn chữ rồi sao chép kết quả sang trình soạn thảo và chọn phông Dong Son Study. Mã U+E000–E01A và U+E020–E023 thuộc vùng dùng riêng Unicode. Khi chia sẻ cho người chưa cài phông, hãy xuất SVG để giữ đúng hình.</p></section>
+<section id="tai" hidden><h2>Tải bộ chữ</h2><p>Dong Son Study · Bảng nghiên cứu và bản mở rộng 1:1</p><div class="paper" id="downloads"></div>
+<h3>Cách sử dụng</h3><p>Với mục Viết song song, cài DongSonViet.ttf và chọn Dong Son Viet. Với bảng 27 mục, cài DongSon.ttf, mở mục Soạn chữ rồi sao chép kết quả sang trình soạn thảo và chọn phông Dong Son Study. Mã U+E000–E01A và U+E020–E023 thuộc vùng dùng riêng Unicode. Khi chia sẻ cho người chưa cài phông, hãy xuất SVG để giữ đúng hình.</p></section>
 </main>
 <footer class="wrap">Việt Cổ &nbsp; / &nbsp; Đông Sơn Script <a href="https://github.com/cryptofundsasia-code/chudongson">Mã nguồn GitHub ↗</a></footer>
-<script src="data.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="app.js"></script><script src="viet-map.js"></script><script src="parallel.js"></script>
 </html>

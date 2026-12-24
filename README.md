@@ -4,6 +4,19 @@ Tra cứu 27 mục trong bảng do Lê Trọng Khánh đề xuất năm 1986. B�
 
 **[Tải DongSon.html để mở trực tiếp trên trình duyệt](https://raw.githubusercontent.com/cryptofundsasia-code/chudongson/main/DongSon.html)** hoặc tải ZIP của kho, giải nén và mở index.html. Không cần máy chủ hay API. Có thể triển khai GitHub Pages từ main, thư mục gốc.
 
+## Viết song song · phiên bản 2
+
+![Tôi yêu tiếng Việt theo quy ước hiện đại](Toi-yeu-tieng-Viet.svg)
+
+Mở trang đầu để thử “Tôi yêu tiếng Việt”. Chọn từng tiếng để xem dạng chữ và điểm mã. Ô trái mã hóa, ô phải đọc ngược. Ví dụ CVNSS4.0 cố định được tính bằng bản 5.0.0-audit-safe do người dùng cung cấp (23 phép thử đạt, 56 nhóm trùng mã). Bộ chuyển đổi 1:1 hoạt động độc lập với CVNSS4.0.
+
+- [DongSonViet.ttf](DongSonViet.ttf) và [DongSonViet.woff2](DongSonViet.woff2) là bộ mở rộng hiện đại, tách khỏi bảng nghiên cứu.
+- [Viet178.csv](Viet178.csv) liệt kê 2 × (17 + 12 × 6) chữ từ U+E100 đến U+E1B1. Phông Dong Son Viet hiển thị chuỗi mã riêng được xuất từ ô phải.
+- modern.py quy định nét bổ sung. parallel.js thực hiện mã hóa, đọc ngược và xuất SVG. Luôn giữ thứ tự các dòng viet-map.js khi nâng cấp.
+- D(E(x)) = NFC(x) với văn bản nhập trong ô. Ký tự ngoài bảng được giữ nguyên. U+E1FF đứng trước mã riêng hoặc chính nó nếu xuất hiện trong đầu vào. Không cam kết giữ nguyên cách phân rã dấu hay kiểu xuống dòng của tệp gốc.
+- Phông giao diện Google Fonts gồm Nunito Sans và Lora, phân phối qua Fontsource, lưu tại chỗ theo [OFL Nunito Sans](nunito-sans-OFL.txt) và [OFL Lora](lora-OFL.txt).
+- Tư liệu in năm 1986, trang 31–33 (trang 32–34 bản PDF người dùng cung cấp), được diễn giải trong mục Tư liệu. Trang 33 bản in có ví dụ, không có toàn bộ bảng glyph. Phần mở rộng không phải bản dịch lịch sử.
+
 ## Tệp sử dụng
 
 - [DongSon.ttf](DongSon.ttf) cài trên máy. Chọn phông Dong Son Study khi dán ký hiệu.
@@ -25,14 +38,14 @@ Sửa glyphs.txt (UTF-8). Sáu cột phân cách bằng | gồm nhãn, cụm Lat
 
 ```sh
 python -m pip install -r requirements.txt
-python build.py
+python modern.py
 python standalone.py
 python -m pip install playwright
 python -m playwright install chromium
 python test.py
 ```
 
-build.py tạo phông, data.js, CSV và ZIP. Chạy standalone.py sau mọi thay đổi giao diện hoặc dữ liệu để đóng gói DongSon.html. Bộ kiểm thử dùng Chromium của Playwright hoặc đường dẫn trong biến CHROME.
+modern.py chạy build.py để tạo phông, data.js, CSV và ZIP. Chạy standalone.py sau mọi thay đổi giao diện hoặc dữ liệu để đóng gói DongSon.html. Bộ kiểm thử dùng Chromium của Playwright hoặc đường dẫn trong biến CHROME.
 
 ## Tham khảo
 

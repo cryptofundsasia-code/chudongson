@@ -9,13 +9,15 @@ def url(file):
     return 'data:application/octet-stream;base64,'+base64.b64encode(Path(file).read_bytes()).decode()
 
 css=read('style.css')
-for name in ['DongSon.ttf','DongSon.woff2']:
+for name in [p.name for p in Path('.').glob('*.woff2')]+['DongSon.ttf']:
     css=css.replace(name,url(name))
 html=read('index.html').replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
-for file in ['data.js','app.js']:
+for file in ['data.js','app.js','viet-map.js','parallel.js']:
     html=html.replace('<script src="'+file+'"></script>','<script>'+read(file)+'</script>')
-files=['DongSon.ttf','DongSon.woff2','DongSon-SVG.zip','DongSon.csv','glyphs.txt']
-links=''.join('document.querySelector(\'a[download][href="'+f+'"]\').setAttribute("download","'+f+'");' for f in files)
+files=['DongSonViet.ttf','DongSonViet.woff2','Viet178.csv','DongSon.ttf','DongSon.woff2','DongSon-SVG.zip','DongSon.csv','glyphs.txt']
+links=''.join('document.querySelectorAll(\'a[download][href="'+f+'"]\').forEach(a=>a.setAttribute("download","'+f+'"));' for f in files)
 import json
 html=html.replace('</html>','<script>'+links+'const embedded='+json.dumps({f:url(f) for f in files})+'; document.querySelectorAll("a[download]").forEach(a=>a.href=embedded[a.download]);</script></html>')
+for license_file in sorted(Path('.').glob('*-OFL.txt')):
+    html+='\n<!-- '+license_file.name+'\n'+read(license_file)+' -->'
 Path('DongSon.html').write_text(html,encoding='utf8')

@@ -222,7 +222,7 @@ function render() {
   );
   $("#detail").hidden = !list.length;
   if (list.length) detail(list.includes(selected) ? selected : list[0]);
-  $("tbody").innerHTML =
+  $("#compare tbody").innerHTML =
     list
       .map(
         (l) =>
@@ -275,7 +275,7 @@ for (const a of "aăâbcdđeêghiklmnoôơpqrstuưvxy") {
 }
 function route() {
   page = location.hash.slice(1);
-  if (!["doi", "viet", "nguon", "tai"].includes(page)) page = "bang";
+  if (!["doi", "viet", "nguon", "tai", "song"].includes(page)) page = "bang";
   all("main>section").forEach(
     (s) =>
       (s.hidden =
@@ -288,7 +288,9 @@ function route() {
   all("nav a").forEach((a) =>
     a.classList.toggle("active", a.hash === "#" + page),
   );
-  window.scrollTo(0, 0);
+  if (!location.hash) $("#song").hidden = false;
+  if (page === "song") $("#song").scrollIntoView();
+  else window.scrollTo(0, 0);
 }
 window.onhashchange = route;
 render();
@@ -413,6 +415,9 @@ for (const [id, s] of [
   );
 }
 for (const [file, title] of Object.entries({
+  "DongSonViet.ttf": "Phông 1:1 cho máy tính",
+  "DongSonViet.woff2": "Phông 1:1 cho web",
+  "Viet178.csv": "178 mã hiện đại",
   "DongSon.ttf": "Phông cài trên máy",
   "DongSon.woff2": "Phông cho website",
   "DongSon-SVG.zip": "31 hình vector riêng",
